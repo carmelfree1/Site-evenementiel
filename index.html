@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FestivalMix 2025 - Musique et Dégustations</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="/" class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                    <path d="M9 18V5l12-2v13"></path>
+                    <circle cx="6" cy="18" r="3"></circle>
+                    <circle cx="18" cy="16" r="3"></circle>
+                </svg>
+                <span>HAPPY RUN</span>
+            </a>
+            <nav class="main-nav">
+                <a href="#about">À propos</a>
+                <a href="#lineup">Programmation</a>
+                <a href="#tasting">Activites</a>
+                <a href="#schedule">Horaires</a>
+                <a href="#mobile-payment">Billets</a>
+                <a href="#location">Lieu</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-menu" id="menu-toggle">
+                    <span class="sr-only">Menu</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="4" y1="6" x2="20" y2="6"></line>
+                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                        <line x1="4" y1="18" x2="20" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-container">
+            <button class="mobile-menu-close" id="mobile-menu-close">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <nav class="mobile-nav">
+                <a href="#about">À propos</a>
+                <a href="#lineup">Programmation</a>
+                <a href="#tasting">Activites</a>
+                <a href="#schedule">Horaires</a>
+                <a href="#mobile-payment">Billets</a>
+                <a href="#location">Lieu</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <h1>HAPPY RUN 2025</h1>
+            <p>Le meilleur du divertissement et des couleurs en un événement</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary btn-lg"><a href="#mobile-payment">Acheter des billets</a></button>
+				<button class="btn btn-outline btn-lg"><a href="#lineup">Voir la programmation</a></button>
+            </div>
+            <div class="hero-info">
+                <div class="hero-info-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                    </svg>
+                    <span>15-17 Juillet 2025</span>
+                </div>
+                <div class="hero-info-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <span>Place jean paul II, yamoussoukro</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section bg-light">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>À propos du festival</h2>
+                    <p>
+                        HAPPY RUN est un événement unique qui combine le meilleur de la musique live, des jeux, des concours et pleins d'autre supprise. 
+                        Pendant trois jours, profitez de performances exceptionnelles d'artistes nationaux, 
+                        tout en découvrant une sélection des meilleurs vins, bières artisanales et spiritueux.
+                    </p>
+                    <p>
+                        Que vous soyez amateur de musique, passionné de gastronomie ou simplement à la recherche d'une expérience 
+                        inoubliable, HAPPY RUN vous promet un week-end riche en découvertes et en émotions.
+                    </p>
+                </div>
+                <div class="about-images">
+                    <div class="about-image">
+                        <img src="Images/image13.jpg" alt="">
+                    </div>
+                    <div class="about-image">
+                        <img src ="Images/image2.jpg" alt="">
+                    </div>
+                    <div class="about-image">
+                        <img src="Images/image6.jpg" alt="">
+                    </div>
+                    <div class="about-image">
+                        <img src="Images/image12.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lineup Section -->
+    <section id="lineup" class="section bg-gray">
+        <div class="container">
+            <h2 class="section-title">Programmation musicale</h2>
+            <div class="lineup-grid">
+                <div class="artist-card">
+                    <div class="artist-card-overlay"></div>
+                    <img src="Images/Himra.jpeg" alt="HIMRA">
+                    <div class="artist-card-content">
+                        <h3>HIMRA</h3>
+                        <p>RAP IVOIRE</p>
+                    </div>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-card-overlay"></div>
+                    <img src="Images/Didi.jpeg" alt="DIDI B">
+                    <div class="artist-card-content">
+                        <h3>DIDI B</h3>
+                        <p>RAP IVOIRE</p>
+                    </div>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-card-overlay"></div>
+                    <img src="Images/3XDAVS.jpeg" alt="3XDAVS">
+                    <div class="artist-card-content">
+                        <h3>3XDAVS</h3>
+                        <p>RAP IVOIRE</p>
+                    </div>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-card-overlay"></div>
+                    <img src="Images/TEAM PAIYA.jpeg" alt="TEAM PAIYA">
+                    <div class="artist-card-content">
+                        <h3>TEAM PAIYA</h3>
+                        <p>RAP IVOIRE</p>
+                    </div>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-card-overlay"></div>
+                    <img src="Images/safarelobiang.jpg" alt="SAFAREL OBIANG">
+                    <div class="artist-card-content">
+                        <h3>SAFAREL OBIANG</h3>
+                        <p>COUPE DECALE</p>
+                    </div>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-card-overlay"></div>
+                    <img src="Images/Suspect 95.jpeg" alt="SUSPECT 95">
+                    <div class="artist-card-content">
+                        <h3>SUSPECT 95</h3>
+                        <p>RAP IVOIRE</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <button class="btn btn-primary btn-lg">Voir tous les artistes</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tasting Section -->
+    <section id="tasting" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Activités</h2>
+            <div class="tasting-grid">
+                <div class="tasting-card">
+                   <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"     fill="none" 
+						 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
+						 class="controller-icon">
+						  <path d="M2 12c0-3 2-6 6-6h8c4 0 6 3 6 6s-2 6-4 6c-1.5 0-2-2-4-2h-4c-2 0-2.5 2-4 2s-4-3-4-6z" />
+						  <path d="M7 10v4" />
+						  <path d="M5 12h4" />
+						  <circle cx="17" cy="11" r="1" />
+						  <circle cx="19" cy="13" r="1" />
+					</svg>
+
+                    <h3>Jeux</h3>
+                    <p>
+                        Découvrez une sélection de jeux conçu dans seul but de vous divertir dans la duree de l'evenement
+                    </p>
+                </div>
+                <div class="tasting-card">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" 
+						 fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" 
+						 stroke-linejoin="round" class="marathon-icon">
+					  <circle cx="13" cy="4" r="2" />
+					  <path d="M13 6v4l-2 2" />
+					  <path d="M13 10l3 2" />
+					  <path d="M11 12l-1 5" />
+					  <path d="M13 12l3 5" />
+					</svg>
+
+                    <h3>Marathons</h3>
+                    <p>
+                        Vous participerez a un marathon dans le but de faire la promotion de l'evenement et de monterer votre joie a la population
+                    </p>
+                </div>
+                <div class="tasting-card">
+                   <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" 
+						 fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" 
+						 stroke-linejoin="round" class="concert-icon">
+					  <circle cx="12" cy="5" r="3" />
+					  <path d="M12 8v7" />
+					  <path d="M9 21h6" />
+					  <path d="M12 15v6" />
+					  <path d="M16 17c1 1 2 1 3 0" />
+					</svg>
+
+                    <h3>Concerts</h3>
+                    <p>
+                      prestations des artistes nationnaux tres connu tels que le celebre HIMRA qui vont mttre une ambiance inoubliable durant tout l'evenement
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="section bg-gray">
+        <div class="container">
+            <h2 class="section-title">Programme</h2>
+            <div class="schedule-grid">
+                <div class="schedule-card">
+                    <div class="schedule-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                        <h3>Vendredi 15 Juillet</h3>
+                    </div>
+                    <ul class="schedule-list">
+                        <li class="schedule-item">
+                            <div class="schedule-time">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                15:00
+                            </div>
+                            <div class="schedule-content">
+                                <p class="schedule-title">DISTRIBUTION DES KITS DE JEUX</p>
+                                <p class="schedule-desc">On distribue des sacs contenant des pompes de couleur pour les jeux qui suivront.</p>
+                            </div>
+                        </li>
+                        <li class="schedule-item">
+                            <div class="schedule-time">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                16:30
+                            </div>
+                            <div class="schedule-content">
+                                <p class="schedule-title">ENJAILLEMENT</p>
+                                <p class="schedule-desc">Enjallements collectifs entre participants de l'evenement</p>
+                            </div>
+                        </li>
+                        <li class="schedule-item">
+                            <div class="schedule-time">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                18:00
+                            </div>
+                            <div class="schedule-content">
+                                <p class="schedule-title">CONCERTS</p>
+                                <p class="schedule-desc">Prestations des deux premiers artiste invites</p>
+                            </div>
+                        </li>
+             </ul>
+                </div>
+                <div class="schedule-card">
+                    <div class="schedule-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                        <h3>Samedi 16 Juillet</h3>
+                    </div>
+                    <ul class="schedule-list">
+                        <li class="schedule-item">
+                            <div class="schedule-time">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                15:00
+                            </div>
+                            <div class="schedule-content">
+                                <p class="schedule-title">Bataille de clans</p>
+                                <p class="schedule-desc">Ça consiste a creer des clans d'au moins 5 joueurs et de s'affronter dans une bataille royale de couleur</p>
+                            </div>
+                        </li>
+                        <li class="schedule-item">
+                            <div class="schedule-time">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                17:00
+                            </div>
+                            <div class="schedule-content">
+                                <p class="schedule-title">INSTANT DEGUSTATION</p>
+                                <p class="schedule-desc">Ç'est le moment oú tout le monde se pose pour manger</p>
+                            </div>
+                        </li>
+                        <li class="schedule-item">
+                            <div class="schedule-time">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                18:00
+                            </div>
+                            <div class="schedule-content">
+                                <p class="schedule-title">CONCERTS</p>
+                                <p class="schedule-desc">Prestation des deux artistes suivants</p>
+                            </div>
+                        </li>
+             </ul>
+                </div>
+                <div class="schedule-card">
+                    <div class="schedule-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                        <h3>Dimanche 17 Juillet</h3>
+                    </div>
+                    <ul class="schedule-list">
+                        <li class="schedule-item">
+                            <div class="schedule-time">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                15:00
+                            </div>
+                            <div class="schedule-content">
+                                <p class="schedule-title">DEFILER</p>
+                                <p class="schedule-desc">Un defiler sera organisé pour par tous les participants du festival</p>
+                            </div>
+                        </li>
+                        <li class="schedule-item">
+                            <div class="schedule-time">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                16:30
+                            </div>
+                            <div class="schedule-content">
+                                <p class="schedule-title">ENJAILLEMENT</p>
+                                <p class="schedule-desc">Dernier enjaillement entre les participants c'est un peu comme un au-revoir</p>
+                            </div>
+                        </li>
+                        <li class="schedule-item">
+                            <div class="schedule-time">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                18:00
+                            </div>
+                            <div class="schedule-content">
+                                <p class="schedule-title">CONCERTS</p>
+                                <p class="schedule-desc">Prestation des deux derniers artistes</p>
+                            </div>
+                        </li>
+           </ul>
+                </div>
+            </div>
+            <div class="text-center">
+                <button class="btn btn-outline">Télécharger le programme complet</button>
+            </div>
+        </div>
+    </section>
+	
+	<section id="mobile-payment">
+    <div class="mmp-container">
+        <!-- Formulaire de paiement -->
+        <div id="mmp-interface">
+            <div class="mmp-header">
+                <h1 class="mmp-title">Achat de billet</h1>
+                <p class="mmp-description">Effectuez un paiement via les services mobile money en Côte d'Ivoire</p>
+            </div>
+
+            <div class="mmp-body">
+                <!-- Choix du fournisseur -->
+                <div class="mmp-group">
+                    <label class="mmp-label">Choisissez votre service</label>
+                    <div class="mmp-providers">
+                        <div class="mmp-provider orange" data-provider="orange" onclick="selectProvider(this, 'orange')">Orange Money</div>
+                        <div class="mmp-provider mtn" data-provider="mtn" onclick="selectProvider(this, 'mtn')">MTN Money</div>
+                        <div class="mmp-provider moov" data-provider="moov" onclick="selectProvider(this, 'moov')">Moov Money</div>
+                        <div class="mmp-provider wave" data-provider="wave" onclick="selectProvider(this, 'wave')">Wave</div>
+                    </div>
+                    <div class="mmp-error" id="provider-error">Veuillez sélectionner un service de paiement</div>
+                </div>
+
+                <form id="mmp-form">
+                    <input type="hidden" id="selected-provider" name="selected-provider" value="">
+
+                    <div class="mmp-group">
+                        <label for="client-name" class="mmp-label">Nom Complet</label>
+                        <input type="text" id="client-name" name="client-name" class="mmp-input" placeholder="Entrez votre nom complet" required minlength="3">
+                        <div class="mmp-error" id="client-name-error">Le nom complet doit contenir au moins 3 caractères</div>
+                    </div>
+
+                    <div class="mmp-group">
+                        <label for="client-phone" class="mmp-label">Numéro de Téléphone</label>
+                        <input type="tel" id="client-phone" name="client-phone" class="mmp-input" placeholder="0XXXXXXXX" pattern="^0[0-9]{8}$" required>
+                        <p class="mmp-note">Le numéro associé à votre compte mobile money</p>
+                        <div class="mmp-error" id="client-phone-error">Veuillez entrer un numéro de téléphone valide (format: 0XXXXXXXX)</div>
+                    </div>
+
+                    <div class="mmp-group">
+                        <label for="payment-amount" class="mmp-label">Montant (FCFA)</label>
+                        <input type="number" id="payment-amount" name="payment-amount" class="mmp-input" placeholder="Entrez le montant" min="100" required>
+                        <div class="mmp-error" id="payment-amount-error">Le montant minimum est de 100 FCFA</div>
+                    </div>
+
+                    <button type="submit" id="submit-payment" class="mmp-btn">Effectuer le Paiement</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Ecran de confirmation -->
+        <div id="mmp-success" class="mmp-success">
+            <div class="mmp-check-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+            </div>
+            <h2 class="mmp-success-title">Paiement Réussi</h2>
+            <p class="mmp-success-msg">Votre transaction a été traitée avec succès. Un SMS de confirmation sera envoyé à votre numéro de téléphone.</p>
+            <p class="mmp-description" style="margin-bottom: 24px;">Merci d'avoir utilisé notre service!</p>
+            <button class="mmp-btn" onclick="resetForm()">Nouveau Paiement</button>
+        </div>
+    </div>
+</section>
+
+   
+    <!-- Location Section -->
+    <section id="location" class="section bg-gray">
+        <div class="container">
+            <div class="location-grid">
+                <div class="location-info">
+                    <h2>Lieu du festival</h2>
+                    <div class="location-address">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <div>
+                            <h3>Place JEAN PAUL II</h3>
+                            <p>Assabou en face de Maire, Yamoussoukro</p>
+                        </div>
+                    </div>
+                    <h3>Comment s'y rendre</h3>
+                    <div class="transport-options">
+                        <div class="transport-option">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                            <div>
+                                <p class="transport-name">En bus</p>
+                                <p class="transport-detail">Lignes 335, 333, 336</p>
+                            </div>
+                        </div>
+                    <div class="transport-option">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                                <path d="M3 9h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9Z"></path>
+                                <path d="m3 9 2.45-4.9A2 2 0 0 1 7.24 3h9.52a2 2 0 0 1 1.8 1.1L21 9"></path>
+                                <path d="M12 3v6"></path>
+                            </svg>
+                            <div>
+                                <p class="transport-name">En voiture</p>
+                                <p class="transport-detail">Parking à proximité (gratuit) - Cependant nous declinons toute charge lors incident </p>
+                            </div>
+                        </div>
+                </div>
+                </div>
+                <div class="location-map">
+                    <img src="Images/CARTE PLACE.png" alt="Carte du lieu du festival">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Restez informé</h2>
+                <p>
+                    Inscrivez-vous à notre newsletter pour recevoir les dernières actualités du festival, 
+                    les annonces d'artistes et les offres spéciales.
+                </p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Votre adresse email" class="newsletter-input">
+                    <button class="btn btn-secondary">S'inscrire</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                            <path d="M9 18V5l12-2v13"></path>
+                            <circle cx="6" cy="18" r="3"></circle>
+                            <circle cx="18" cy="16" r="3"></circle>
+                        </svg>
+                        <span>Happy Run</span>
+                    </div>
+                    <p>
+                        Le meilleur du divertissement et des couleurs en un événement.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="#about">À propos</a></li>
+                        <li><a href="#lineup">Programmation</a></li>
+                        <li><a href="#tasting">Activités</a></li>
+                        <li><a href="#schedule">Programme</a></li>
+                        <li><a href="#mobile-payment">Billets</a></li>
+                        <li><a href="#location">Lieu</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Informations</h3>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Conditions générales</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                        <li><a href="#">Presse</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <span>+225 05 74 23 00 43</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <span>contact@happyrun.com</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>Place jean paul II, Yamoussoukro</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025  Happy Run. Tous droits réservés.</p>
+                <p>L'abus d'alcool est dangereux pour la santé, à consommer avec modération.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>
